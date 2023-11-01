@@ -1,9 +1,12 @@
-Introduction
+# Introduction
 
 
-Eyewear Industry Background Knowledge
-1. How does the business work?
-1.1 How to get prescription eyewear as an offline customer :
+## Eyewear Industry Background Knowledge
+
+### 1. How does the business work?
+
+#### 1.1 How to get prescription eyewear as an offline customer:
+
     1. Schedule an Eye Exam:
        - If you're experiencing vision problems or it's been a while since your last check-up, book an appointment with an optometrist or ophthalmologist for a comprehensive eye exam.
     
@@ -47,7 +50,7 @@ Eyewear Industry Background Knowledge
     
     11. Follow-up:   
     - Some optometrists recommend a follow-up visit to ensure the prescription is correct and the glasses are comfortable.
-1.2 How to prepare prescription eyewear for a customer as eyewear store owner:
+#### 1.2 How to prepare prescription eyewear for a customer as eyewear store owner:
     1. Customer Consultation:
        - Begin with a thorough consultation to understand the customer's needs and preferences.
        - Review the prescription provided by the customer. Ensure it's recent (typically within the last 1-2 years).
@@ -92,11 +95,14 @@ Eyewear Industry Background Knowledge
     12. Maintain Records:
        - Keep detailed records of each customer's purchases, prescriptions, and preferences. This not only aids in any future purchases but also ensures you can provide replacements or repairs as needed.
 
-1. How does the business work online?
+### 1. How does the business work online?
 
-2. How many roles take into this business?
+### 2. How many roles take into this business?
+
 ![fcb98351-a073-4c65-a898-ec76fe78953c](https://github.com/Shoplazza/eyewear/assets/37362503/57da5842-764b-4bc2-b168-4d7ed13aa0cd)
+
   https://www.mermaidchart.com/app/projects/d8c23aa9-dbbd-498c-90c2-d585e613bd29/diagrams/1e86ce78-04d6-4333-ba51-28d5f29a8e61/version/v0.1/edit
+
   1. Optometrist
     - Responsibilities:
       1. Perform eye exams to check for vision problems and diseases.
