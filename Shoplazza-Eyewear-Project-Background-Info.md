@@ -1,9 +1,9 @@
 Introduction
-Xxxxxx provide eyewear solution to help make the merchant's life easier, grow up their business
+
 
 Eyewear Industry Background Knowledge
 1. How does the business work?
-1.1 How to get prescription eyewear as a offline customer :
+1.1 How to get prescription eyewear as an offline customer :
     1. Schedule an Eye Exam:
        - If you're experiencing vision problems or it's been a while since your last check-up, book an appointment with an optometrist or ophthalmologist for a comprehensive eye exam.
     
@@ -229,7 +229,7 @@ Eyewear Industory Terminology
 - Intermediate Vision
   - Vision needed for arm's length activities, like computer work.
 - Distance Vision
-  - Vision needed for farther activities, like driving.
+  - Vision needed for further activities, like driving.
 - Near Vision
   - Vision needed for close-up activities, like reading.
 5. Digital Tools and Features:
