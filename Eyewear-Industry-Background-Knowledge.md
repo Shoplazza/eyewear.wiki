@@ -87,7 +87,7 @@ Whether you're a first-time glasses wearer or a seasoned connoisseur of spectacl
 
 ### Online Eyewear Business Operation
 
-(Continue with similar formatting for online business operations)
+![image](https://github.com/Shoplazza/eyewear/assets/37362503/45cd6fd5-a918-40e2-83c9-da36102dd391)
 
 ### Roles in the Eyewear Business
 
