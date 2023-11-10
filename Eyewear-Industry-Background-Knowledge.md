@@ -5,7 +5,7 @@
 
 ### 1. How does the business work?
 
-#### 1.1 How to get prescription eyewear as an offline customer:
+### 1.1 How to get prescription eyewear as an offline customer:
 
     1. Schedule an Eye Exam:
        - If you're experiencing vision problems or it's been a while since your last check-up, book an appointment with an optometrist or ophthalmologist for a comprehensive eye exam.
